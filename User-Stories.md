@@ -84,7 +84,7 @@ Given: Game is running?
 When: Info event triggers  
 Then: Corresponding info box appears  
 
-**Scenario**: Info box is dismissed player  
+**Scenario**: Info box is dismissed by player  
 Given: Info box exists  
 When: Player performs a certain action  
 Then: Info box disappears  
