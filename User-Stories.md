@@ -43,11 +43,18 @@ Then: The item is contaminated
 
 ## Story: Some items can be interacted with
 
-**Scenario**: Item can be interacted with  
+**Scenario**: Grabbable item can be interacted with  
 Given: The player holds an item  
 Given: The item is interactable  
 When: The player presses the interact button  
 Then: The item performs an action  
+
+**Scenario**: Static object can be interacted with  
+Given: The player isn't holding an iteam  
+Given: The player is pointing at an ungrabbable object  
+Given: The object is interactable  
+When: The player presses the grab button  
+Then: The item performs and action  
 
 ## Story: Door can be opened
 
