@@ -4,4 +4,4 @@ Welcome to the farmasia-vr wiki!
 
 - [[Git]]
 - [[Code Review | Code-Review]]
-- [[User Stories | User-Stories]]
+- [[Design]]
