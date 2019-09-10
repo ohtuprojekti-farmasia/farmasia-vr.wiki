@@ -8,7 +8,9 @@ This document describes the practices we have decided to adopt when conducting c
 
 Listed below are the current code review pairs:
 
-- PLACEHOLDER
+- Reko & Veikka
+- Kukkis & Eetu
+- Daniel & Heidi
 
 These pairs will rotate and new pairs are formed during sprint planning. Your task as a developer is to review your partners code, and give (constructive) feedback as is usual during code reviews. They in turn will comment on your code.
 
