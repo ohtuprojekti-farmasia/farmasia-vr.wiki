@@ -5,3 +5,4 @@ Welcome to the farmasia-vr wiki!
 - [[Git]]
 - [[Code Review | Code-Review]]
 - [[Design]]
+- [[Deployment]]
