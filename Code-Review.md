@@ -6,7 +6,12 @@ This document describes the practices we have decided to adopt when conducting c
 
 ## Code review in practice
 
-Due to the nature of our workflow, code reviews are performed after a commit has been pushed to the `dev` branch. This means that you should request a code review by moving the task to `Waiting For Review` column **before** you mark a task as done (see our [Definition of Done](https://github.com/ohtuprojekti-farmasia/farmasia-vr/blob/master/Docs/DefinitionOfDone.md)). Each team member should watch the `Waiting For Review` column and review its tasks. After all of the task's commits have been reviewed by someone the task can be moved to `Done`.
+Due to the nature of our workflow, code reviews are performed after a commit has been pushed to the `dev` branch. This means that you should request a code review by moving the task to `Waiting For Review` column **before** you mark a task as done (see our [Definition of Done](https://github.com/ohtuprojekti-farmasia/farmasia-vr/blob/master/Docs/DefinitionOfDone.md)). Commit hashes should be added to the task comment. If there are many commits to one file the file should be also added to the comment. 
+
+Each team member should watch the `Waiting For Review` column and review its tasks. When a team member chooses a task for review, the task comment should be updated to include the reviewers name and the task should be assigned for the reviewer.
+
+After all of the task's commits have been reviewed by someone the task can be moved to `Done`.
+
 
 A few guidelines to a successful code review:
 
